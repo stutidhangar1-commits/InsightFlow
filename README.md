@@ -1,7 +1,7 @@
-DataIQ – Smart Data Analysis Dashboard
+InsightFlow – Smart Data Analysis Dashboard
    An interactive data analysis platform built with Python and Streamlit.
 About the Project
-   DataIQ is an interactive data analysis dashboard developed using Python and Streamlit. It aims to simplify data exploration, data cleaning, analysis, and visualization through an easy-to-use interface.
+   InsightFlow is an interactive data analysis dashboard developed using Python and Streamlit. It aims to simplify data exploration, data cleaning, analysis, and visualization through an easy-to-use interface.
    The project brings essential data analysis operations together in one place, helping users work with datasets without writing separate code for every task.
 
 ✨ Key Features
@@ -18,17 +18,16 @@ Note: The feature list should match the functionality implemented in the current
 
 🛠️ Technologies Used
 
-Technology| Purpose
-Python    | Core programming language
-Streamlit | Interactive web application
-Pandas    | Data manipulation
-NumPy     | Numerical operations
-Plotly    | Interactive visualizations
-OpenPyXL  | Excel file handling
+Python    - Core programming language
+Streamlit - Interactive web application
+Pandas    - Data manipulation
+NumPy     - Numerical operations
+Plotly    - Interactive visualizations
+OpenPyXL  - Excel file handling
 
 📂 Project Structure
 
-DataIQ/
+InsightFlow/
 │
 ├── app.py
 ├── requirements.txt
@@ -41,16 +40,16 @@ Additional Python modules may be included as the project structure expands.
 ⚙️ Installation and Setup
 
 1. Clone the repository
-  git clone YOUR_GITHUB_REPOSITORY_URL
+   git clone https://github.com/stutidhangar1-commits/InsightFlow.git
 
 2. Navigate to the project folder
-  cd DataIQ
+   cd InsightFlow
 
 3. Install dependencies
-  pip install -r requirements.txt
+   pip install -r requirements.txt
 
 4. Run the application
-  streamlit run app.py
+   streamlit run app.py
 
 The application will open in your browser.
 
@@ -75,4 +74,4 @@ The main objective of DataIQ is to make data analysis more accessible by combini
 - Downloadable analysis reports
 - Machine learning integration
 
-Project: DataIQ – Smart Data Analysis Dashboard
+Project: InsightFlow– Smart Data Analysis Dashboard
