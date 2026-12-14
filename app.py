@@ -2,9 +2,9 @@ import streamlit as st
 import pandas as pd
 import plotly.express as px
 
-st.set_page_config(page_title="DataIQ", page_icon="📊", layout="wide")
+st.set_page_config(page_title="InsightFlow", page_icon="📊", layout="wide")
 
-st.title("📊 DataIQ")
+st.title("📊 InsightFlow")
 st.write("Smart Data Analysis Dashboard")
 
 file = st.file_uploader("Upload CSV or Excel", type=["csv", "xlsx"])
@@ -101,4 +101,4 @@ if file:
             "text/csv"
         )
 
-st.caption("Created with Python | DataIQ")
+st.caption("Created with Python | InsightFlow")
